@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Neeraj Rajbhar - MCA student and Full Stack Developer portfolio.">
+    <meta name="theme-color" content="#080812">
+    <title>Neeraj Rajbhar | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<header class="navbar">
+    <div class="container nav-container">
+        <a href="#home" class="logo">&lt;Neeraj<span>/&gt;</span></a>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Toggle theme">☀️</button>
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+            <a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+<main>
+<section id="home" class="hero">
+    <div class="container hero-container">
+        <div class="hero-content">
+            <p class="hero-intro">👋 Hello, I'm</p>
+            <h1>Neeraj <span>Rajbhar</span></h1>
+            <h2>I'm a <span id="typing-text">Full Stack Developer</span></h2>
+            <p class="hero-description">MCA student and developer building practical web and mobile applications with Java, MERN Stack, Flutter, Python, and modern databases.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                <a href="assets/Neeraj_Rajbhar_Resume.pdf" class="btn secondary-btn" download>Download Resume</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/Neerajbhar" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/neeraj56" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="mailto:neerajrajbhar56@gmail.com">Email ↗</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="profile-card">
+                <div class="profile-orbit orbit-one"></div><div class="profile-orbit orbit-two"></div>
+                <div class="profile-avatar" aria-label="Developer illustration">NR</div>
+                <span class="floating-chip chip-one">Java</span><span class="floating-chip chip-two">MERN</span><span class="floating-chip chip-three">Flutter</span>
+                <div class="profile-caption"><strong>Building real-world solutions</strong><span>Web • Mobile • Security</span></div>
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator"><span>Scroll Down</span><span>↓</span></div>
+</section>
+
+<section id="about" class="section">
+<div class="container">
+    <p class="section-label">01 · ABOUT ME</p>
+    <h2 class="section-title">Building useful software, one project at a time.</h2>
+    <div class="about-content"><div class="about-text">
+        <p>I am a Full Stack Developer with hands-on experience in MERN Stack, Flutter, Java, and Python.</p>
+        <p>I enjoy creating practical applications with clean interfaces, REST APIs, authentication, databases, and user-focused experiences.</p>
+        <p>I also have knowledge of cybersecurity fundamentals, secure coding practices, and application security.</p>
+        <p>Currently pursuing MCA, I am focused on improving my problem-solving skills and building projects that solve real-world problems.</p>
+    </div></div>
+</div>
+</section>
+
+<section id="skills" class="section">
+<div class="container">
+    <p class="section-label">02 · SKILLS</p>
+    <h2 class="section-title">My technical toolkit</h2>
+    <div class="skills-grid">
+        <article class="skill-panel"><div class="skill-heading"><span class="skill-icon">⌘</span><h3>Backend</h3></div>
+            <div class="skill-row"><div><span>Java</span><b>85%</b></div><i><em style="--level:85%"></em></i></div>
+            <div class="skill-row"><div><span>Node.js</span><b>82%</b></div><i><em style="--level:82%"></em></i></div>
+            <div class="skill-row"><div><span>Express.js</span><b>80%</b></div><i><em style="--level:80%"></em></i></div>
+            <div class="skill-row"><div><span>Python</span><b>75%</b></div><i><em style="--level:75%"></em></i></div>
+        </article>
+        <article class="skill-panel"><div class="skill-heading"><span class="skill-icon">⌘</span><h3>Frontend</h3></div>
+            <div class="skill-row"><div><span>React.js</span><b>85%</b></div><i><em style="--level:85%"></em></i></div>
+            <div class="skill-row"><div><span>JavaScript</span><b>82%</b></div><i><em style="--level:82%"></em></i></div>
+            <div class="skill-row"><div><span>HTML5</span><b>90%</b></div><i><em style="--level:90%"></em></i></div>
+            <div class="skill-row"><div><span>CSS3 / Tailwind</span><b>85%</b></div><i><em style="--level:85%"></em></i></div>
+        </article>
+        <article class="skill-panel"><div class="skill-heading"><span class="skill-icon">◉</span><h3>Database</h3></div>
+            <div class="skill-row"><div><span>MongoDB</span><b>85%</b></div><i><em style="--level:85%"></em></i></div>
+            <div class="skill-row"><div><span>MySQL</span><b>82%</b></div><i><em style="--level:82%"></em></i></div>
+            <div class="skill-row"><div><span>Firebase</span><b>78%</b></div><i><em style="--level:78%"></em></i></div>
+            <div class="skill-row"><div><span>SQL</span><b>80%</b></div><i><em style="--level:80%"></em></i></div>
+        </article>
+        <article class="skill-panel"><div class="skill-heading"><span class="skill-icon">✦</span><h3>Tools & Security</h3></div>
+            <div class="tool-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span><span>Figma</span><span>Android Studio</span><span>REST API</span><span>JWT</span><span>Cybersecurity</span></div>
+        </article>
+    </div>
+</div>
+</section>
+
+<section id="projects" class="section">
+<div class="container">
+    <p class="section-label">03 · MY WORK</p><h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid">
+        <article class="project-card"><div class="project-image"><img src="assets/projects/budgetbuddy.svg" alt="BudgetBuddy dashboard illustration" loading="lazy"><span class="project-number">01</span></div>
+        <div class="project-content"><h3>BudgetBuddy — Expense Tracker</h3><p>MERN-based student expense tracker with income and expense management, budget alerts, analytics, savings goals, JWT authentication, and MongoDB.</p><div class="project-tech"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>JWT</span></div><div class="project-actions"><a href="https://github.com/Neerajbhar" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="assets/projects/car-care.svg" alt="Car Care mobile application illustration" loading="lazy"><span class="project-number">02</span></div>
+        <div class="project-content"><h3>Car Care Mobile Application</h3><p>Flutter and Firebase application for finding nearby garages, viewing service options, getting directions, and supporting vehicle-service workflows.</p><div class="project-tech"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Google Maps</span></div><div class="project-actions"><a href="https://github.com/Neerajbhar" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="assets/projects/smart-campus.svg" alt="Smart Campus Navigation illustration" loading="lazy"><span class="project-number">03</span></div>
+        <div class="project-content"><h3>Smart Campus Navigation System</h3><p>MERN-based indoor navigation system for the MCA department. Users scan a QR code, choose a destination, and follow mapped routes; admins manage locations and routes.</p><div class="project-tech"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>QR</span></div><div class="project-actions"><a href="https://github.com/Neerajbhar" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article>
+    </div>
+</div>
+</section>
+
+<section id="education" class="section">
+<div class="container">
+    <p class="section-label">04 · EDUCATION</p><h2 class="section-title">My Academic Journey</h2>
+    <div class="timeline">
+        <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><span class="timeline-date">2025 – 2027</span><h3>Master of Computer Applications</h3><h4>Dr. D. Y. Patil Institute of Management & Entrepreneur Development</h4><p>Pune, Maharashtra · MCA</p><small>Currently pursuing</small></div></div>
+        <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><span class="timeline-date">2021 – 2024</span><h3>Bachelor of Computer Applications</h3><h4>Rosary College of Commerce and Arts</h4><p>Goa</p><small>Completed</small></div></div>
+    </div>
+</div>
+</section>
+
+<section id="certifications" class="section">
+<div class="container">
+    <p class="section-label">05 · CERTIFICATIONS</p><h2 class="section-title">Certifications & Achievements</h2>
+    <div class="certifications-grid">
+        <article class="certificate-card"><div class="certificate-preview"><img src="assets/certificates/certificate_TD-NEER-AIT-1153_page-0001.jpg" alt="Tutedude AI Tools Course certificate" loading="lazy"></div>
+        <div class="certificate-content"><span class="certificate-status">Certification</span><h3>Tutedude AI Tools Course</h3><p>Successfully completed the AI Tools Course. Certificate ID: TD-NEER-AIT-1153.</p><a href="assets/certificates/certificate_TD-NEER-AIT-1153_page-0001.jpg" class="certificate-link" target="_blank" rel="noopener noreferrer">View Certificate →</a></div></article>
+        <article class="certificate-card"><div class="certificate-preview"><img src="assets/certificates/Neeraj_Rajbhar_Hackathon_Certificate_2025.pdf_page-0001.jpg" alt="SciTech Innovation Hackathon 2025 certificate" loading="lazy"></div>
+        <div class="certificate-content"><span class="certificate-status">Achievement</span><h3>SciTech Innovation Hackathon 2025</h3><p>Certificate of participation in the SciTech Innovation Hackathon 2025 held in Pune.</p><a href="assets/certificates/Neeraj_Rajbhar_Hackathon_Certificate_2025.pdf_page-0001.jpg" class="certificate-link" target="_blank" rel="noopener noreferrer">View Certificate →</a></div></article>
+    </div>
+</div>
+</section>
+
+<section id="contact" class="section contact-section">
+<div class="container">
+    <p class="section-label">06 · LET'S CONNECT</p><h2 class="section-title">Let's build something <span class="gradient-text">great together.</span></h2>
+    <p class="contact-text">Have a project, internship, or job opportunity? Send me a message and I'll get back to you.</p>
+    <div class="contact-layout">
+        <div class="contact-info">
+            <h3>Open to opportunities.</h3><p>I'm currently open to software development opportunities, internships, and interesting projects.</p>
+            <a class="contact-detail" href="mailto:neerajrajbhar56@gmail.com"><span>✉</span><div><small>Email</small><strong>neerajrajbhar56@gmail.com</strong></div></a>
+            <a class="contact-detail" href="https://www.linkedin.com/in/neeraj56" target="_blank" rel="noopener noreferrer"><span>in</span><div><small>LinkedIn</small><strong>linkedin.com/in/neeraj56</strong></div></a>
+            <a class="contact-detail" href="https://github.com/Neerajbhar" target="_blank" rel="noopener noreferrer"><span>⌘</span><div><small>GitHub</small><strong>github.com/Neerajbhar</strong></div></a>
+            <div class="contact-detail"><span>⌖</span><div><small>Location</small><strong>Pune, Maharashtra, India</strong></div></div>
+        </div>
+        <form class="contact-form" id="contactForm">
+            <!-- EmailJS reads these form fields by their name attributes. -->
+            <input type="text" name="website" tabindex="-1" autocomplete="off" class="honeypot" aria-hidden="true">
+            <input type="hidden" name="time" id="messageTime">
+            <div class="form-row"><label>Your Name<input type="text" name="name" placeholder="Enter your name" required autocomplete="name"></label><label>Email<input type="email" name="email" placeholder="Enter your email" required autocomplete="email"></label></div>
+            <label>Subject<input type="text" name="title" placeholder="Enter subject" required></label>
+            <label>Message<textarea name="message" placeholder="Write your message..." rows="6" required></textarea></label>
+            <button type="submit" class="send-btn">Send Message <span>➤</span></button>
+            <p class="form-note" id="formStatus">Your message will be sent directly to my email.</p>
+        </form>
+    </div>
+</div>
+</section>
+</main>
+
+<footer><p>© <span id="currentYear"></span> Neeraj Rajbhar · Built with HTML, CSS & JavaScript.</p></footer>
+<!-- EmailJS browser SDK MUST load before script.js -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="js/particles.js"></script>
+<script src="js/script.js"></script>
+<script src="js/animations.js"></script>
+
+
+
+</body>
+</html>
